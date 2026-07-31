@@ -1,21 +1,28 @@
 Expense Tracker 💰
 
-A modern full-stack expense management application that helps users record and manage their income and expenses, monitor spending patterns, and understand their financial activity through a simple and interactive dashboard.
+   A modern full-stack expense management application that helps users record and manage their income and expenses, monitor spending patterns, and understand their financial activity through a simple and interactive dashboard.
 
 Features
 
-💰 Add and manage income and expenses
- 📊 Track spending patterns
- 📈 View financial activity through interactive insights
- 🧾 Maintain transaction records
- 🎯 Monitor budgeting habits
- 📱 Responsive and user-friendly interface
+   💰 Add and manage income and expenses
+  
+   📊 Track spending patterns
+   
+   📈 View financial activity through interactive insights
+   
+   🧾 Maintain transaction records
+   
+   🎯 Monitor budgeting habits
+   
+   📱 Responsive and user-friendly interface
 
 Tech Stack
 
- Frontend: React, Vite, CSS
- Backend: Java, Spring Boot
- Database: MySQL
+   Frontend: React, Vite, CSS
+   
+   Backend: Java, Spring Boot
+   
+   Database: MySQL
 
 Workflow
 
